@@ -32,7 +32,6 @@
 ### 📊 GitHub Stats:
 ![GitSkins contribution heatmap](https://www.gitskins.com/api/section/heatmap?username=timovibes&theme=github-dark)
 
-![](https://github-readme-stats.shion.dev/api?username=timovibes&theme=transparent&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=timovibes&theme=transparent&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=timovibes&theme=transparent&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
