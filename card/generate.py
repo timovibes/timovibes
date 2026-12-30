@@ -5,8 +5,9 @@ USER = "timovibes"
 ROLE = "Full Stack Dev"
 LANGUAGES = "TypeScript, JavaScript, Python, Kotlin"
 PROJECTS = [
-    ("Penny", "calendar-first finance app"),
-    ("custom-rdbms", "database built from scratch"),
+    ("nothing", "Stripe-inspired payments demo"),
+    ("final-wildlife-monitoring", "wildlife sightings app"),
+    ("leavemanagement", "multi-role leave system"),
 ]
 HERE = pathlib.Path(__file__).parent
 COLS, CW, LH = 56, 7.8, 22.5          # right column: characters, char width, line height

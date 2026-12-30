@@ -74,38 +74,41 @@
 <text x="524.4" y="174.0" class="v" textLength="296.4" xml:space="preserve">TypeScript, JavaScript, Python, Kotlin</text>
 <text x="384.0" y="206.5" class="h" textLength="62.4" xml:space="preserve">Projects</text>
 <path d="M454.2 202.5H820.8" class="l"/>
-<text x="384.0" y="229.0" class="k" textLength="46.8" xml:space="preserve">Penny:</text>
-<text x="438.6" y="229.0" class="d" textLength="171.6" xml:space="preserve">......................</text>
-<text x="618.0" y="229.0" class="v" textLength="202.8" xml:space="preserve">calendar-first finance app</text>
-<text x="384.0" y="251.5" class="k" textLength="101.4" xml:space="preserve">custom-rdbms:</text>
-<text x="493.2" y="251.5" class="d" textLength="109.2" xml:space="preserve">..............</text>
-<text x="610.2" y="251.5" class="v" textLength="210.6" xml:space="preserve">database built from scratch</text>
-<text x="384.0" y="284.0" class="h" textLength="93.6" xml:space="preserve">GitHub stats</text>
-<path d="M485.4 280.0H820.8" class="l"/>
-<text x="384.0" y="306.5" class="k" textLength="109.2" xml:space="preserve">Contributions:</text>
-<text x="501.0" y="306.5" class="d" textLength="39.0" xml:space="preserve">.....</text>
-<text x="547.8" y="306.5" class="v" textLength="39.0" xml:space="preserve">1,600</text>
-<text x="618.0" y="306.5" class="k" textLength="93.6" xml:space="preserve">Active days:</text>
-<text x="719.4" y="306.5" class="d" textLength="70.2" xml:space="preserve">.........</text>
-<text x="797.4" y="306.5" class="v" textLength="23.4" xml:space="preserve">214</text>
-<text x="384.0" y="329.0" class="k" textLength="54.6" xml:space="preserve">Streak:</text>
-<text x="446.4" y="329.0" class="d" textLength="101.4" xml:space="preserve">.............</text>
-<text x="555.6" y="329.0" class="v" textLength="31.2" xml:space="preserve">175d</text>
-<text x="618.0" y="329.0" class="k" textLength="93.6" xml:space="preserve">Best streak:</text>
-<text x="719.4" y="329.0" class="d" textLength="62.4" xml:space="preserve">........</text>
-<text x="789.6" y="329.0" class="v" textLength="31.2" xml:space="preserve">175d</text>
-<text x="384.0" y="351.5" class="k" textLength="46.8" xml:space="preserve">Repos:</text>
-<text x="438.6" y="351.5" class="d" textLength="124.8" xml:space="preserve">................</text>
-<text x="571.2" y="351.5" class="v" textLength="15.6" xml:space="preserve">17</text>
-<text x="618.0" y="351.5" class="k" textLength="78.0" xml:space="preserve">Followers:</text>
-<text x="703.8" y="351.5" class="d" textLength="101.4" xml:space="preserve">.............</text>
-<text x="813.0" y="351.5" class="v" textLength="7.8" xml:space="preserve">8</text>
-<rect x="384" y="376.0" width="30" height="14" fill="#f7768e"/>
-<rect x="414" y="376.0" width="30" height="14" fill="#ff9e64"/>
-<rect x="444" y="376.0" width="30" height="14" fill="#e0af68"/>
-<rect x="474" y="376.0" width="30" height="14" fill="#9ece6a"/>
-<rect x="504" y="376.0" width="30" height="14" fill="#73daca"/>
-<rect x="534" y="376.0" width="30" height="14" fill="#7dcfff"/>
-<rect x="564" y="376.0" width="30" height="14" fill="#7aa2f7"/>
-<rect x="594" y="376.0" width="30" height="14" fill="#bb9af7"/>
+<text x="384.0" y="229.0" class="k" textLength="62.4" xml:space="preserve">nothing:</text>
+<text x="454.2" y="229.0" class="d" textLength="132.6" xml:space="preserve">.................</text>
+<text x="594.6" y="229.0" class="v" textLength="226.2" xml:space="preserve">Stripe-inspired payments demo</text>
+<text x="384.0" y="251.5" class="k" textLength="202.8" xml:space="preserve">final-wildlife-monitoring:</text>
+<text x="594.6" y="251.5" class="d" textLength="46.8" xml:space="preserve">......</text>
+<text x="649.2" y="251.5" class="v" textLength="171.6" xml:space="preserve">wildlife sightings app</text>
+<text x="384.0" y="274.0" class="k" textLength="124.8" xml:space="preserve">leavemanagement:</text>
+<text x="516.6" y="274.0" class="d" textLength="117.0" xml:space="preserve">...............</text>
+<text x="641.4" y="274.0" class="v" textLength="179.4" xml:space="preserve">multi-role leave system</text>
+<text x="384.0" y="306.5" class="h" textLength="93.6" xml:space="preserve">GitHub stats</text>
+<path d="M485.4 302.5H820.8" class="l"/>
+<text x="384.0" y="329.0" class="k" textLength="109.2" xml:space="preserve">Contributions:</text>
+<text x="501.0" y="329.0" class="d" textLength="39.0" xml:space="preserve">.....</text>
+<text x="547.8" y="329.0" class="v" textLength="39.0" xml:space="preserve">1,600</text>
+<text x="618.0" y="329.0" class="k" textLength="93.6" xml:space="preserve">Active days:</text>
+<text x="719.4" y="329.0" class="d" textLength="70.2" xml:space="preserve">.........</text>
+<text x="797.4" y="329.0" class="v" textLength="23.4" xml:space="preserve">214</text>
+<text x="384.0" y="351.5" class="k" textLength="54.6" xml:space="preserve">Streak:</text>
+<text x="446.4" y="351.5" class="d" textLength="101.4" xml:space="preserve">.............</text>
+<text x="555.6" y="351.5" class="v" textLength="31.2" xml:space="preserve">175d</text>
+<text x="618.0" y="351.5" class="k" textLength="93.6" xml:space="preserve">Best streak:</text>
+<text x="719.4" y="351.5" class="d" textLength="62.4" xml:space="preserve">........</text>
+<text x="789.6" y="351.5" class="v" textLength="31.2" xml:space="preserve">175d</text>
+<text x="384.0" y="374.0" class="k" textLength="46.8" xml:space="preserve">Repos:</text>
+<text x="438.6" y="374.0" class="d" textLength="124.8" xml:space="preserve">................</text>
+<text x="571.2" y="374.0" class="v" textLength="15.6" xml:space="preserve">17</text>
+<text x="618.0" y="374.0" class="k" textLength="78.0" xml:space="preserve">Followers:</text>
+<text x="703.8" y="374.0" class="d" textLength="101.4" xml:space="preserve">.............</text>
+<text x="813.0" y="374.0" class="v" textLength="7.8" xml:space="preserve">8</text>
+<rect x="384" y="398.5" width="30" height="14" fill="#f7768e"/>
+<rect x="414" y="398.5" width="30" height="14" fill="#ff9e64"/>
+<rect x="444" y="398.5" width="30" height="14" fill="#e0af68"/>
+<rect x="474" y="398.5" width="30" height="14" fill="#9ece6a"/>
+<rect x="504" y="398.5" width="30" height="14" fill="#73daca"/>
+<rect x="534" y="398.5" width="30" height="14" fill="#7dcfff"/>
+<rect x="564" y="398.5" width="30" height="14" fill="#7aa2f7"/>
+<rect x="594" y="398.5" width="30" height="14" fill="#bb9af7"/>
 </svg>
