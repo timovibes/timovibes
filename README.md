@@ -1,4 +1,4 @@
-![Timothy Chepkonga's profile card](https://www.gitskins.com/api/section/hero?username=timovibes&theme=github-dark&style=aura)
+<p align="center"><img width="100%" alt="Timothy Chepkonga, Full Stack Dev" src="./card/profile.svg"></p>
 
 ### Tech I use
 

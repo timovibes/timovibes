@@ -1,0 +1,23 @@
+name: update profile card
+on:
+  schedule:
+    - cron: "15 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["card/generate.py", ".github/workflows/profile-card.yml"]
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 card/generate.py
+      - name: Save the card if it changed
+        run: |
+          git diff --quiet card/profile.svg && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "update profile card" card/profile.svg
+          git push
